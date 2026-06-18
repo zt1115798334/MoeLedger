@@ -1,0 +1,129 @@
+# ==========================================
+# Built application files
+# ==========================================
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+app/build/
+core/*/build/
+feature/*/build/
+plugin-registry/build/
+
+# Local configuration file
+local.properties
+
+# Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+
+# Firebase
+google-services.json
+
+# Kotlin
+*.kotlin_module
+
+# NDK
+obj/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Build
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Gradle
+.gradle/
+build/
+app/build/
+core/*/build/
+feature/*/build/
+plugin-registry/build/
+buildSrc/.gradle/
+buildSrc/build/
+
+# Local configuration
+local.properties
+
+# Firebase
+google-services.json
+
+# Keystore
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+
+# NDK
+obj/
+.externalNativeBuild/
+.cxx/
